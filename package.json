@@ -76,7 +76,7 @@
     "pull-file-reader": "^1.0.2",
     "single-instance": "0.0.1",
     "wrtc": "^0.4.7",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "browserify": "^17.0.1",
